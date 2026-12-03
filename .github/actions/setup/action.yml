@@ -41,7 +41,7 @@ inputs:
   anchor-version:
     description: 'Anchor CLI version'
     required: false
-    default: '1.0.2'
+    default: '1.2.2'
   install-just:
     description: 'Install just'
     required: false
