@@ -18,14 +18,14 @@ borsh = { workspace = true, features = ["derive"] }
 litesvm = { workspace = true, optional = true }
 tabled = { version = "0.21", optional = true }
 dtor = { version = "1.0", optional = true }
-solana-address = "2.2"
-solana-account-info = "3"
-solana-cpi = "3"
-solana-instruction = "3"
-solana-program-error = "3"
+solana-address = "2.8.0"
+solana-account-info = "3.2.0"
+solana-cpi = "3.1.0"
+solana-instruction = "4.0.0"
+solana-program-error = "3.0.1"
 solana-pubkey = { workspace = true }
 solana-account = { version = "4", optional = true }
-solana-rpc-client = { version = "4", optional = true }
+solana-rpc-client = { version = "4.3.2", optional = true }
 anchor-lang = { workspace = true, optional = true }
 serde = { version = "1.0", features = ["derive"], optional = true }
 solana-sdk = { workspace = true, optional = true }

@@ -11,11 +11,11 @@ solana-sdk = ["dep:solana-sdk"]
 
 [dependencies]
 borsh = { workspace = true, features = ["derive"] }
-solana-account-info = "2.0"
-solana-cpi = "2.0"
-solana-instruction = "2.0"
-solana-program-error = "2.0"
-solana-pubkey = "2.0"
+solana-account-info = "3.2.0"
+solana-cpi = "3.1.0"
+solana-instruction = "4.0.0"
+solana-program-error = "3.0.1"
+solana-pubkey = "4.4.0"
 serde = { version = "1.0", features = ["derive"], optional = true }
 solana-sdk = { workspace = true, optional = true }
 num-derive.workspace = true
