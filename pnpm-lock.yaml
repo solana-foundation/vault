@@ -33,7 +33,7 @@ importers:
         specifier: 6.0.1
         version: 6.0.1(16cefb547b90daf4034c65edfa874580)
       '@solana/kit':
-        specifier: ^8.5.0
+        specifier: ^8.6.0
         version: 8.6.0(typescript@5.9.3)
       '@solana/prettier-config-solana':
         specifier: ^0.0.7
@@ -90,8 +90,8 @@ importers:
         specifier: ^0.18.0
         version: 0.18.0(@solana/kit@8.6.0(typescript@5.9.3))
       '@solana-program/token-2022':
-        specifier: ^0.20.1
-        version: 0.20.1(@solana/kit@8.6.0(typescript@5.9.3))(@solana/sysvars@8.6.0(typescript@5.9.3))
+        specifier: ^0.20.2
+        version: 0.20.2(@solana/kit@8.6.0(typescript@5.9.3))(@solana/sysvars@8.6.0(typescript@5.9.3))
       '@solana/connector':
         specifier: ^0.3.0
         version: 0.3.0(@tanstack/react-query@5.101.4(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-native@0.85.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.2.18)(react@19.2.9)(supports-color@8.1.1))(react@19.2.9)(typescript@5.9.3)
@@ -99,7 +99,7 @@ importers:
         specifier: ^1.0.1
         version: 1.0.1(@base-ui/react@1.5.0(@types/react@19.2.18)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(motion@12.40.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(tailwindcss@4.3.5)
       '@solana/kit':
-        specifier: ^8.5.0
+        specifier: ^8.6.0
         version: 8.6.0(typescript@5.9.3)
       '@solana/vault':
         specifier: workspace:*
@@ -1375,8 +1375,8 @@ packages:
     peerDependencies:
       '@solana/kit': ^8.5.0
 
-  '@solana-program/token-2022@0.20.1':
-    resolution: {integrity: sha512-HTQ5vLr/WmKMYJHDfUlZYD7qwJUebso6B7fI0JmdPZTP2Ol+NfgZ/2KTWQNvpjLsBHvn7ex1T9bjyzsqJSlCgA==}
+  '@solana-program/token-2022@0.20.2':
+    resolution: {integrity: sha512-IjKcf7VB0b9F8Zpc6vyJpgL84X67bDr83ruJFEOtoDq+CdZk7enaMdF9jx8bX98mo6WiGyQaIQ4CymL+gmWKtg==}
     peerDependencies:
       '@solana/kit': ^8.5.0
       '@solana/sysvars': ^8.0.0
@@ -4958,9 +4958,6 @@ packages:
   undici-types@8.3.0:
     resolution: {integrity: sha512-j375ScV60dom+YkPFIfTLcOiPxkN/buHz5GobjLhixFuANaNs3C9l4GmrWqejgXWJ7BbJcFYpTEUkS1Ge8bpZQ==}
 
-  undici-types@8.9.0:
-    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
-
   unist-util-is@6.0.1:
     resolution: {integrity: sha512-LsiILbtBETkDz8I9p1dQ0uyRUWuaQzd/cuEeS1hoRSyW5E5XGmTzlwY1OrNzzakGowI9Dr/I8HVaw4hTtnxy8g==}
 
@@ -6478,7 +6475,7 @@ snapshots:
     dependencies:
       '@solana/kit': 8.6.0(typescript@5.9.3)
 
-  '@solana-program/token-2022@0.20.1(@solana/kit@8.6.0(typescript@5.9.3))(@solana/sysvars@8.6.0(typescript@5.9.3))':
+  '@solana-program/token-2022@0.20.2(@solana/kit@8.6.0(typescript@5.9.3))(@solana/sysvars@8.6.0(typescript@5.9.3))':
     dependencies:
       '@solana-program/record': 0.6.0(@solana/kit@8.6.0(typescript@5.9.3))
       '@solana-program/system': 0.16.0(@solana/kit@8.6.0(typescript@5.9.3))
@@ -7405,7 +7402,7 @@ snapshots:
       '@solana/errors': 6.10.0(typescript@5.9.3)
       '@solana/rpc-spec': 6.10.0(typescript@5.9.3)
       '@solana/rpc-spec-types': 6.10.0(typescript@5.9.3)
-      undici-types: 8.9.0
+      undici-types: 8.12.4
     optionalDependencies:
       typescript: 5.9.3
 
@@ -10519,8 +10516,6 @@ snapshots:
   undici-types@8.12.4: {}
 
   undici-types@8.3.0: {}
-
-  undici-types@8.9.0: {}
 
   unist-util-is@6.0.1:
     dependencies:
