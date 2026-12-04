@@ -14,7 +14,7 @@ borsh = "1.5.7"
 litesvm = "0.18.3"
 solana-sdk = "4.0.1"
 test-case = "3.3.1"
-solana-pubkey = { version = "3", features = ["borsh"] }
+solana-pubkey = { version = "4.4.0", features = ["borsh"] }
 spl-token = "9"
 vault_common = { path = "libs/vault_common" }
 num-derive = "0.4.2"
