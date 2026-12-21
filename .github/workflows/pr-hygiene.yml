@@ -1,0 +1,19 @@
+name: PR hygiene
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: pr-hygiene-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  pr-hygiene:
+    uses: solana-foundation/github-workflows/.github/workflows/pr-hygiene.yml@326993a9ccdf8ca4bb8dda940f786b1639973fc4 # v0.7.0
